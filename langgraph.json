@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./src/Chatapp/agent.py:graph"
+  },
+  "env": ".env",
+  "auth": {
+    "path": "./src/security/auth.py:auth"
+  }
+}
